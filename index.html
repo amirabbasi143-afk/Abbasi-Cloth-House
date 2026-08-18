@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abbasi Cloth House</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- NO query parameters here! -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        FREE SHIPPING ON ALL ORDERS NATIONWIDE | PREMIUM UNSTITCHED FABRICS
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="menu-icon" id="menu-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            
+            <a href="#" class="logo">
+                ABBASI <span style="font-weight: 300;">CLOTH HOUSE</span>
+            </a>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#catalog">UNSTITCHED</a></li>
+                <li><a href="#contact">STORE LOCATOR</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <a href="https://wa.me/923039787836" class="btn-whatsapp" target="_blank">
+                    WhatsApp Order
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Slider Section -->
+    <section id="home" class="hero-slider-section">
+        <div class="slider-container" id="slider-container">
+            <!-- Slides injected by app.js -->
+        </div>
+        <!-- Navigation Controls -->
+        <a class="slider-btn prev" id="prev-slide">&#10094;</a>
+        <a class="slider-btn next" id="next-slide">&#10095;</a>
+    </section>
+
+    <!-- Promotional Video Section -->
+    <section id="video-section" style="padding: 4rem 0; background-color: #f9f9f9; text-align: center; border-bottom: 1px solid #eee;">
+        <div class="container">
+            <h2 class="section-title" style="margin-bottom: 2rem;">LATEST FROM STORE</h2>
+            <div style="max-width: 800px; margin: 0 auto; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                <video controls width="100%" preload="metadata" style="display: block;">
+                    <source src="video.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Filters -->
+    <section class="category-filters">
+        <div class="container text-center">
+            <button class="filter-btn active" data-filter="all">ALL</button>
+            <button class="filter-btn" data-filter="Women">WOMEN</button>
+            <button class="filter-btn" data-filter="Men">MEN</button>
+        </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section id="catalog" class="catalog-section">
+        <div class="container">
+            <h2 class="section-title">NEW ARRIVALS</h2>
+            <div class="divider"></div>
+            
+            <!-- Products Grid -->
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be injected here by app.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info-box">
+                    <h3>VISIT OUR STORE</h3>
+                    <p>Experience the quality of our fabrics in person.</p>
+                    <p class="address">
+                        <a href="https://maps.google.com/?q=Near+selai+center+Allah+abad+chungi+road" target="_blank">
+                            Near selai center, Allah abad chungi road
+                        </a>
+                    </p>
+                </div>
+                <div class="contact-info-box">
+                    <h3>CUSTOMER SERVICE</h3>
+                    <p>Have a question? We are here to help.</p>
+                    <p class="phone"><a href="tel:03039787836">0303-9787836</a></p>
+                    <p class="whatsapp"><a href="https://wa.me/923039787836" target="_blank">Chat on WhatsApp</a></p>
+                    <p class="tiktok" style="margin-top: 10px;"><a href="https://www.tiktok.com/@abbasiclothhouse1" target="_blank" style="font-weight: 500; color: #000;">Follow on TikTok (@abbasiclothhouse1)</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 ABBASI CLOTH HOUSE. ALL RIGHTS RESERVED.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts (NO QUERY PARAMETERS so it works locally!) -->
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
