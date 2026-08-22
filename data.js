@@ -3,7 +3,7 @@ const dailySlides = [
     {
         image: "images/shop-promo.jpg",
         title: "HUGE VARIETY OF FABRICS",
-        subtitle: "1500 wala Lawn ka 3 Piece suit sirf 1000 rupay mein!"
+        subtitle: "Lawn ka behtareen 3 Piece suit sirf 2500 rupay mein!"
     },
     {
         image: "images/fabric-1.jpg",
@@ -66,7 +66,7 @@ const products = [
         category: "Women",
         name: "Lawn 3-Piece Suit (Sale)",
         description: "Beautiful unstitched lawn 3-piece.",
-        price: "Rs. 1,000",
+        price: "Rs. 2,500",
         image: "images/shop-promo.jpg"
     }
 ];
